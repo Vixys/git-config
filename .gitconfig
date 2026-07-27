@@ -51,6 +51,7 @@
 	sc = !git-sc
 	pf = pull --ff-only
 	pff = pull --ff-only
+	cp = cherry-pick
 	ca = commit --amend -m
 	frm = !git-frm
 	rbm = !git-rbm
